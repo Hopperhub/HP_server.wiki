@@ -27,3 +27,5 @@
 4. 后台库——原生、express、KOA
 
 5. 后台管理（MIS）: boostrap
+
+6. 数据库：MySQL、Oracle、MongoDB、Redis
